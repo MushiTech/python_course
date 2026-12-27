@@ -1,0 +1,11 @@
+name = input("Hello Sir/Madam, Allow me to ask you a quwestion. What is your name? ")
+job = input("Which job do you like most? ")
+hobby = input("Sorry for bothering you, but what is your hobby? ")
+retirement = input("One last question sir/madam, after retirement, what do you want to do? ")
+confermation = input("Thank you so much sir/madam for your time. Do you want to see your short bio-data? (Yes/No) ")
+if confermation.lower() == "yes":
+    print("Your name is", name)
+    print("Your job is", job)
+    print("Your hobby is", hobby)
+    print("After retirement you want to", retirement)
+print("Thank you so much Sir/Madam. Best of luck for your future. Have a good day!")
